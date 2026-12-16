@@ -329,6 +329,66 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .writing{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px;align-items:start}
 @media (max-width:760px){.writing{grid-template-columns:minmax(0,1fr)}}
 
+
+/* Luxenomicon flagship */
+.now{text-decoration:none;color:inherit;transition:border-color .15s}
+.now:hover{border-color:var(--sys)}
+.chapters{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}
+.chapters i{height:6px;border-radius:3px;background:var(--line)}
+.chapters i.on{background:var(--sys)}
+.case.flagship{border-color:color-mix(in srgb,var(--sys) 55%,var(--line));box-shadow:0 0 0 1px color-mix(in srgb,var(--sys) 25%,transparent),var(--shadow)}
+.flag-tag{align-self:flex-start;font-family:var(--f-mono);font-size:.72rem;letter-spacing:.08em;text-transform:uppercase;color:var(--sys);border:1px solid color-mix(in srgb,var(--sys) 50%,var(--line));background:color-mix(in srgb,var(--sys) 10%,transparent);padding:4px 10px;border-radius:999px}
+.case .how[style*="--how"]{border-left-color:var(--how)}
+.case .how[style*="--how"] b{color:var(--how)}
+.lux-deep{grid-column:1/-1;border-top:1px solid var(--line);padding:clamp(18px,3vw,32px);display:grid;gap:20px;min-width:0}
+.lux-nums{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,120px),1fr));gap:10px;margin-top:6px}
+.lux-nums div:last-child{grid-column:1/-1}
+.lux-nums div{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px 16px;display:grid;gap:4px}
+.lux-nums b{font-family:var(--f-display);font-weight:900;font-size:2.4rem;line-height:.9;color:var(--sys)}
+.lux-nums span{font-family:var(--f-mono);font-size:.72rem;letter-spacing:.04em;text-transform:uppercase;color:var(--muted);line-height:1.35}
+.lux-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,280px),1fr));gap:20px}
+.spells{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}
+@media (max-width:560px){.spells{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.spells figure{margin:0;display:grid;gap:6px}
+.spells video{width:100%;aspect-ratio:16/9;border-radius:8px;background:#000;display:block;object-fit:cover}
+.spells figcaption{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+.lux-grid.two-up{grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+.lux-panel{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:18px 20px;display:grid;gap:12px;align-content:start;min-width:0}
+.lux-panel h4{font-family:var(--f-display);font-weight:800;font-size:1.45rem;line-height:1;text-transform:uppercase;margin:0}
+.lux-panel p{color:var(--muted);font-size:.93rem}
+.lux-panel .note{font-size:.85rem;border-top:1px solid var(--line);padding-top:10px}
+.loop{list-style:none;margin:0;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,130px),1fr));gap:10px;counter-reset:step}
+.loop li{position:relative;counter-increment:step;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 12px 12px;display:grid;gap:4px;align-content:start}
+.loop li::before{content:counter(step,decimal-leading-zero);font-family:var(--f-mono);font-size:.7rem;color:var(--sys)}
+.loop li b{font-family:var(--f-display);font-weight:800;font-size:1.15rem;text-transform:uppercase;line-height:1}
+.loop li span{font-size:.82rem;color:var(--muted);line-height:1.35}
+.loop li:last-child{border-color:color-mix(in srgb,var(--sys) 50%,var(--line))}
+.els{display:flex;flex-wrap:wrap;gap:6px}
+.els span{font-family:var(--f-mono);font-size:.78rem;padding:4px 10px;border-radius:999px;border:1px solid color-mix(in srgb,var(--el) 60%,transparent);background:color-mix(in srgb,var(--el) 16%,transparent);color:var(--fg)}
+.react{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.react li{display:flex;flex-wrap:wrap;align-items:center;gap:6px;font-size:.9rem;padding:8px 10px;border:1px solid var(--line);border-radius:8px;background:var(--card)}
+.react li span{font-family:var(--f-mono);font-size:.78rem;color:var(--muted)}
+.react li i{font-style:normal;color:var(--sys);font-weight:700}
+.react li b{font-weight:700}
+.seeds{display:grid;grid-template-columns:repeat(15,1fr);gap:4px;max-width:340px}
+.seeds i{aspect-ratio:1;border-radius:3px;background:var(--sys)}
+.seeds i.partial{background:transparent;box-shadow:inset 0 0 0 2px var(--sys)}
+.acts{list-style:none;margin:0;padding:0;display:grid;gap:6px}
+.acts li{display:grid;grid-template-columns:10px minmax(0,1fr);column-gap:12px;align-items:start}
+.acts li::before{content:"";grid-row:1/3;width:10px;height:100%;min-height:34px;border-radius:5px;background:var(--a)}
+.acts li b{font-weight:700;font-size:.95rem}
+.acts li span{font-family:var(--f-mono);font-size:.74rem;color:var(--muted)}
+.ticks{margin:0;padding-left:18px;display:grid;gap:4px;font-size:.9rem}
+.ticks li::marker{color:var(--sys)}
+.road{list-style:none;margin:0;padding:0;display:grid;gap:0}
+.road li{display:grid;grid-template-columns:96px minmax(0,1fr);gap:12px;padding:9px 0 9px 16px;border-left:2px solid var(--line);position:relative}
+.road li::before{content:"";position:absolute;left:-6px;top:14px;width:10px;height:10px;border-radius:50%;background:var(--card);box-shadow:inset 0 0 0 2px var(--muted)}
+.road li.done::before{background:var(--sys);box-shadow:none}
+.road li.cur::before{background:var(--accent);box-shadow:0 0 0 4px color-mix(in srgb,var(--accent) 25%,transparent)}
+.road li b{font-family:var(--f-mono);font-size:.75rem;text-transform:uppercase;letter-spacing:.06em;color:var(--fg);padding-top:2px}
+.road li span{font-size:.9rem;color:var(--muted)}
+@media (max-width:460px){.road li{grid-template-columns:minmax(0,1fr);gap:2px}.seeds{grid-template-columns:repeat(10,1fr)}}
+
 @media (prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -365,18 +425,19 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
         <a class="btn" id="resume" href="resume.pdf" target="_blank" rel="noopener" hidden>Résumé (PDF)</a>
         <a class="btn" href="#contact">Get in touch</a>
       </div>
-      <div class="now" aria-label="Current project">
-        <div class="row"><span>NOW BUILDING</span><span>~30%</span></div>
-        <strong>Luxenomicon: Fall of the Obligator</strong>
-        <div class="bar" role="progressbar" aria-valuenow="30" aria-valuemin="0" aria-valuemax="100" aria-label="Luxenomicon progress"><span></span></div>
-      </div>
+      <a class="now" href="#luxenomicon" aria-label="Current project: Luxenomicon">
+        <div class="row"><span>NOW BUILDING</span><span>Chapter 1 of 6 playable</span></div>
+        <strong>Luxenomicon: The Scattered Arcana</strong>
+        <div class="chapters" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i><i></i></div>
+        <div class="row"><span>Solo · Unity</span><span>Free demo spring 2027</span></div>
+      </a>
     </div>
 
     <div class="hand" aria-label="Filter work by discipline">
       <button class="dcard" type="button" data-filter="systems">
         <div class="band"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><circle cx="24" cy="24" r="6"/><path d="M24 6v8M24 34v8M6 24h8M34 24h8M11 11l6 6M31 31l6 6M37 11l-6 6M17 31l-6 6"/></svg></div>
         <h3>Systems</h3>
-        <p>Loops, rules, and card economies, from a roguelite to a full tabletop RPG.</p>
+        <p>Loops, rules, and card economies, from a real-time deckbuilder to a full tabletop RPG.</p>
         <div class="foot"><span>Luxenomicon · Mermory</span><span data-count="systems">3</span></div>
       </button>
       <button class="dcard" type="button" data-filter="narrative">
@@ -445,6 +506,142 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
 
     <div class="featured" id="featured-main">
 
+      <!-- LUXENOMICON (flagship: always first) -->
+      <article class="case flagship" data-tags="systems level narrative audio" id="luxenomicon">
+        <div class="media" style="--c:var(--sys)">
+          <div class="stage">
+            <figure class="shot" data-slide="0"><video controls playsinline preload="none" poster="images/poster-lux-highlights.jpg"><source src="media/lux-highlights.mp4" type="video/mp4"></video><figcaption>A Wood chapter run, village to boss · 1:10 · music: my main theme</figcaption></figure>
+            <figure class="shot" data-slide="1" hidden><img src="images/lux-cauldron.webp" alt="Luxenomicon: a forest fight with a poison cauldron and a hand of spell cards" loading="lazy"><figcaption>Forest fight · poison spreads from a witch’s cauldron</figcaption></figure>
+            <figure class="shot" data-slide="2" hidden><img src="images/lux-woodgiant.webp" alt="Luxenomicon: the Wood Giant boss looming over the player" loading="lazy"><figcaption>The Wood Giant</figcaption></figure>
+            <figure class="shot" data-slide="3" hidden><img src="images/lux-decktable.webp" alt="Luxenomicon deck table: choosing one of two upgrade paths for the Mini Water Wave card" loading="lazy"><figcaption>Deck table · every card has two upgrade paths</figcaption></figure>
+            <figure class="shot" data-slide="4" hidden><img src="images/lux-poisonfog.webp" alt="Luxenomicon: a poison cloud hitting an enemy for 20 damage in a dark forest" loading="lazy"><figcaption>Poison cloud in the Dark Swamp</figcaption></figure>
+            <figure class="shot" data-slide="5" hidden><img src="images/lux-swamp.webp" alt="Luxenomicon: a guardian ent in the misty swamp" loading="lazy"><figcaption>A guardian ent in the swamp</figcaption></figure>
+            <figure class="shot" data-slide="6" hidden><img src="images/lux-village.webp" alt="Luxenomicon: the village hub with the gate to the Wood chapter" loading="lazy"><figcaption>The village hub</figcaption></figure>
+          </div>
+          <div class="thumbs"></div>
+          <div class="lux-nums" aria-label="Luxenomicon by the numbers">
+            <div><b>68</b><span>cards in the game</span></div>
+            <div><b>2</b><span>upgrade paths per card</span></div>
+            <div><b>6</b><span>elements that counter each other</span></div>
+            <div><b>4</b><span>guardian mini-bosses before the gate</span></div>
+            <div><b>~40</b><span>minute target run, start to boss</span></div>
+          </div>
+        </div>
+        <div class="body">
+          <div class="typeline"><span class="eyebrow">Real-time 3D Deckbuilder · Roguelite · Solo</span><span class="pips"><i class="pip" data-t="systems" title="Systems"></i><i class="pip" data-t="level" title="Level"></i><i class="pip" data-t="narrative" title="Narrative"></i><i class="pip" data-t="audio" title="Audio"></i></span></div>
+          <span class="flag-tag">Flagship · in development</span>
+          <h3>Luxenomicon<em>The Scattered Arcana</em></h3>
+          <p class="desc">Trapped inside a cursed book, you survive by throwing your playing cards as spells. There are no turns: enemies come at you the moment a fight starts. My goal is to put the satisfying deckbuilding of games like <i>Slay the Spire</i> inside a hard, old-school action adventure, with Souls-like bosses that fight your deck as well as you.</p>
+          <p class="how" style="--how:var(--sys)"><b>The design question</b>What happens to deckbuilding when you can’t stop to think? Every card choice has to be readable at a glance, so elements, combos and costs are built to be learned by feel during a fight, not studied on a pause screen.</p>
+          <dl class="stats">
+            <dt>Role</dt><dd>Solo designer, developer and composer; friends help with testing and sound</dd>
+            <dt>Engine</dt><dd>Unity · C# · my own level tools</dd>
+            <dt>Status</dt><dd>Wood chapter (1 of 6) playable · free demo planned for spring 2027</dd>
+            <dt>Shows</dt><dd>Card and boss design, procedural levels, tools, playtesting, music</dd>
+          </dl>
+          <ul class="tracks">
+          <li><div class="t"><b>Main Theme</b><span>The theme that plays over the highlights video.</span><span class="meta">Music · 2:10</span></div><div class="p"><audio controls preload="none" src="media/lux-main-theme.mp3"></audio></div></li>
+          </ul>
+        </div>
+
+        <div class="lux-deep" aria-label="Luxenomicon design breakdown">
+          <div class="lux-panel wide">
+            <h4>The run, start to finish</h4>
+            <ol class="loop">
+              <li><b>Village</b><span>Take quests, spend upgrades</span></li>
+              <li><b>Enter the book</b><span>A new layout every run</span></li>
+              <li><b>Fight in real time</b><span>Throw cards as spells</span></li>
+              <li><b>Explore</b><span>NPCs, puzzles, secrets, chests</span></li>
+              <li><b>Four guardians</b><span>Beat them to open the gate</span></li>
+              <li><b>Boss</b><span>It fights your deck</span></li>
+              <li><b>Run ends</b><span>Run rewards fade; new cards and village upgrades stay</span></li>
+            </ol>
+          </div>
+
+          <div class="lux-panel wide">
+            <h4>Spells in motion</h4>
+            <p>Each card has its own short preview clip that plays in the deck builder, so players can see what a spell does before they pick it. A few of the 68:</p>
+            <div class="spells">
+              <figure><video muted loop playsinline preload="none" poster="media/spells/firewall.jpg" aria-label="Firewall spell preview"><source src="media/spells/firewall.mp4" type="video/mp4"></video><figcaption>Firewall</figcaption></figure>
+              <figure><video muted loop playsinline preload="none" poster="media/spells/geyser.jpg" aria-label="Geyser spell preview"><source src="media/spells/geyser.mp4" type="video/mp4"></video><figcaption>Geyser</figcaption></figure>
+              <figure><video muted loop playsinline preload="none" poster="media/spells/magma_rain.jpg" aria-label="Magma Rain spell preview"><source src="media/spells/magma_rain.mp4" type="video/mp4"></video><figcaption>Magma Rain</figcaption></figure>
+              <figure><video muted loop playsinline preload="none" poster="media/spells/hollow_void.jpg" aria-label="Hollow Void spell preview"><source src="media/spells/hollow_void.mp4" type="video/mp4"></video><figcaption>Hollow Void</figcaption></figure>
+              <figure><video muted loop playsinline preload="none" poster="media/spells/rejuvenation_tree.jpg" aria-label="Rejuvenation Tree spell preview"><source src="media/spells/rejuvenation_tree.mp4" type="video/mp4"></video><figcaption>Rejuvenation Tree</figcaption></figure>
+              <figure><video muted loop playsinline preload="none" poster="media/spells/standing_wave.jpg" aria-label="Standing Wave spell preview"><source src="media/spells/standing_wave.mp4" type="video/mp4"></video><figcaption>Standing Wave</figcaption></figure>
+            </div>
+          </div>
+
+          <div class="lux-grid">
+            <div class="lux-panel">
+              <h4>Six elements</h4>
+              <div class="els">
+                <span style="--el:#5fae5a">Wood</span><span style="--el:#4c9fe0">Water</span><span style="--el:#9aa6b2">Metal</span><span style="--el:#b0844f">Earth</span><span style="--el:#ef7a3c">Fire</span><span style="--el:#b07ce0">Sorcery</span>
+              </div>
+              <p>Every card has an element, and elements counter each other, so you build for the enemy ahead. Every enemy in the Wood chapter is Wood type, so fire cards hit hard, and fire players get a gentler first chapter.</p>
+            </div>
+            <div class="lux-panel">
+              <h4>Cards that combine</h4>
+              <ul class="react">
+                <li><span>Fire</span><i>+</i><span>Soaked enemy</span><i>→</i><b>Scalding steam</b></li>
+                <li><span>Poison</span><i>+</i><span>Wet enemy</span><i>→</i><b>A spreading toxic pool</b></li>
+                <li><span>Fleeting cards</span><i>→</i><b>Copy other cards</b></li>
+                <li><span>Summon cards</span><i>→</i><b>Allies that fight beside you</b></li>
+              </ul>
+            </div>
+            <div class="lux-panel">
+              <h4>Bosses fight your deck</h4>
+              <p>Bosses are Souls-like: they beat you until you learn them. They also attack your deck directly. A boss can slip poison cards into it, so you choose between playing a card that hurts you or letting it waste a slot in your hand. Deeper in, regular enemies start doing it too.</p>
+            </div>
+          </div>
+
+          <div class="lux-grid two-up">
+            <div class="lux-panel">
+              <h4>Runs that rebuild themselves</h4>
+              <p>I built a run generator in Unity that joins hand-made level pieces door to door in a new order each run, on one mostly straight path. Spare doorways sometimes open into side rooms for puzzles and chests. Each act gets a difficulty budget to spend on enemies, so later acts can afford tougher ones, and a seed number replays any run exactly.</p>
+              <div class="seeds" role="img" aria-label="28 of 30 test seeds built all four acts, and all 30 reached the boss"></div>
+              <p class="meta">30 test seeds · 28 built all four acts · all 30 reached the boss</p>
+              <p class="note">I also made the editor tools behind it: a Room Builder with a “Save as level segment” button, doorway and spawn markers for store-bought pieces, and a top-down preview of each generated layout.</p>
+            </div>
+            <div class="lux-panel">
+              <h4>The Wood chapter</h4>
+              <p>The first chapter starts cosy and grows darker the deeper you go, from sunny meadows to a black-water swamp, before the Wood Giant.</p>
+              <ol class="acts">
+                <li style="--a:#8fcf6a"><b>Forest Path</b><span>~8 min · first easy puzzle, a hidden chest</span></li>
+                <li style="--a:#6fae55"><b>Logging Camp</b><span>~10 min · goblin camp, lever puzzle</span></li>
+                <li style="--a:#4f8a4a"><b>Bogwood</b><span>~10 min · fog, a timed trial, a secret stump</span></li>
+                <li style="--a:#355f3c"><b>Dark Swamp</b><span>~7 min · werewolves, an elite fight, a rune puzzle</span></li>
+                <li style="--a:#c0503a"><b>Wood Giant</b><span>~5 min · boss arena</span></li>
+              </ol>
+              <p class="note">Beating the Giant earns glasses that see through the mist on the hub island, which opens the road to the Water chapter.</p>
+            </div>
+          </div>
+
+          <div class="lux-grid two-up">
+            <div class="lux-panel">
+              <h4>Playtest, fix, repeat</h4>
+              <p>Friends have played the build over several rounds. I log their feedback in a shared doc and cross items off as I fix them; most of the list is done. Ideas still open for after the demo:</p>
+              <ul class="ticks">
+                <li>Combo cards that need other cards to reach full strength</li>
+                <li>Casting with the mouse instead of number keys</li>
+                <li>Cards locked to classes</li>
+              </ul>
+              <p class="note">Every card and enemy is tracked in a spell status sheet and an enemy stats sheet, including numbers for all four guardian ents.</p>
+            </div>
+            <div class="lux-panel">
+              <h4>Roadmap</h4>
+              <ol class="road">
+                <li class="done"><b>Done</b><span>Real-time card combat, elements, status effects and reactions, all 68 cards, Wood enemies and guardians, several playtest rounds</span></li>
+                <li class="cur"><b>Now</b><span>Polish the Wood chapter, more puzzles and secrets, the village hub, and a Steam page</span></li>
+                <li><b>Spring 2027</b><span>Free Wood chapter demo on Steam, shown at MomoCon in Atlanta</span></li>
+                <li><b>2027</b><span>Water, Metal, Earth, Fire and Sorcery chapters, each with its own enemies, puzzles, NPCs and boss</span></li>
+                <li><b>2028</b><span>Full release on Steam for PC: six chapters, six bosses, six classes</span></li>
+              </ol>
+              <p class="note">The look is old-school adventure in a PS1 and early PS2 style: cute, then dark. Co-op is planned too, and when you and a friend both fall, you fight each other to be crowned king of the losers.</p>
+            </div>
+          </div>
+        </div>
+      </article>
+
       <!-- LYRAM -->
       <article class="case" data-tags="level narrative audio" id="lyram">
         <div class="media" style="--c:var(--nar)">
@@ -475,30 +672,6 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
           <div class="btns">
             <a class="btn primary" data-link="lyramVideo" href="#" target="_blank" rel="noopener" hidden>Watch gameplay</a>
             <a class="btn" data-link="lyramPlay" href="#" target="_blank" rel="noopener" hidden>Play it</a>
-          </div>
-        </div>
-      </article>
-
-      <!-- LUXENOMICON -->
-      <article class="case" data-tags="systems" id="luxenomicon">
-        <div class="media" style="--c:var(--sys)">
-          <div class="stage">
-            <figure class="shot" data-slide="0"><img src="images/luxenomicon-1.webp" alt="Luxenomicon battle with a hand of cards" loading="lazy"><figcaption>Battle with a hand of cards</figcaption></figure>
-            <figure class="shot contain" data-slide="1" hidden><img src="images/luxenomicon-2.webp" alt="Luxenomicon screenshot" loading="lazy"><figcaption>Luxenomicon · screenshot 2</figcaption></figure>
-          </div>
-          <div class="thumbs"></div>
-        </div>
-        <div class="body">
-          <div class="typeline"><span class="eyebrow">RTS · Roguelite · Card Game</span><span class="pips"><i class="pip" data-t="systems" title="Systems"></i></span></div>
-          <h3>Luxenomicon<em>Fall of the Obligator</em></h3>
-          <p class="desc">My current project: a real-time strategy adventure built as a roguelite card game. It’s where my systems work lives right now, from the deck and run structure to how real-time pressure changes the way cards get played.</p>
-          <!-- ADD: the core loop in one sentence, plus a screenshot of a balance sheet / card list / flowchart. Hiring managers love seeing the spreadsheet behind the game. -->
-          <dl class="stats">
-            <dt>Status</dt><dd>In development · about 30% complete</dd>
-            <dt>Shows</dt><dd>Systems design, card design, game loops</dd>
-          </dl>
-          <div class="btns">
-            <a class="btn primary" data-link="luxenomiconPage" href="#" target="_blank" rel="noopener" hidden>Follow development</a>
           </div>
         </div>
       </article>
@@ -1005,6 +1178,13 @@ fetch("resume.pdf",{method:"HEAD"}).then(r=>{
 }).catch(()=>{});
 
 /* Galleries */
+// play spell previews only while on screen
+(function(){ const vids=[...document.querySelectorAll(".spells video")]; if(!vids.length) return;
+  if(!("IntersectionObserver" in window)){ vids.forEach(v=>{v.preload="auto"; v.play().catch(()=>{});}); return; }
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const io=new IntersectionObserver(es=>es.forEach(e=>{ const v=e.target; if(e.isIntersecting && !reduce){ v.preload="auto"; v.play().catch(()=>{}); } else v.pause(); }),{threshold:.35});
+  vids.forEach(v=>io.observe(v)); })();
+document.querySelectorAll(".seeds").forEach(el=>{ for(let i=0;i<30;i++){ const d=document.createElement("i"); if(i>=28) d.className="partial"; el.appendChild(d);} });
 document.querySelectorAll(".stage").forEach(stage=>{
   const slides = [...stage.querySelectorAll(":scope > .shot")];
   const bar = stage.parentElement.querySelector(":scope > .thumbs");
@@ -1061,12 +1241,12 @@ function applyFilter(tag, scroll){
   /* Audio view: reel, Sound & Music intro, Lyram, the library, the other audio projects, then "More sound work" last */
   if (tag==="audio"){
     lead.before(intro); intro.classList.add("lead-in");
-    lead.appendChild(lyram); lead.hidden = false;
+    lead.appendChild(document.getElementById("luxenomicon")); lead.appendChild(lyram); lead.hidden = false;
     featured.parentNode.insertBefore(lib, featured); lib.classList.add("first");
     featured.after(extra);
   } else {
     lib.prepend(intro); intro.classList.remove("lead-in");
-    featured.prepend(lyram); lead.hidden = true;
+    featured.prepend(document.getElementById("luxenomicon")); document.getElementById("luxenomicon").after(lyram); lead.hidden = true;
     document.getElementById("empty").after(lib); lib.classList.remove("first");
     lib.appendChild(extra);
   }
@@ -1099,7 +1279,7 @@ document.querySelectorAll("[data-copy]").forEach(b=>{
 function selectText(el){ const r=document.createRange(); r.selectNodeContents(el); const s=getSelection(); s.removeAllRanges(); s.addRange(r); }
 
 /* Only one clip plays at a time */
-document.addEventListener("play", e=>{ document.querySelectorAll("audio,video").forEach(m=>{ if (m!==e.target) m.pause(); }); }, true);
+document.addEventListener("play", e=>{ if (e.target.closest(".spells")) return; document.querySelectorAll("audio,video").forEach(m=>{ if (m!==e.target && !m.closest(".spells")) m.pause(); }); }, true);
 document.getElementById("yr").textContent = new Date().getFullYear();
 </script>
 </body>
